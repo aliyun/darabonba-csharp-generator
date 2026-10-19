@@ -60,6 +60,7 @@ namespace Darabonba.Test
             }
         }
 
+        #if DARA_ASYNC_ENUMERABLES_API
         public async IAsyncEnumerable<string> Test3Async()
         {
             IEnumerable<string> it = UtilClient.Test1();
@@ -71,6 +72,7 @@ namespace Darabonba.Test
                 yield return test;
             }
         }
+        #endif
 
         public int? Test4()
         {

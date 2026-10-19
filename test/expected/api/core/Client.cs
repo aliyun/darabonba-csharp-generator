@@ -291,6 +291,7 @@ namespace Darabonba.Test
                     Event = event_,
                 };
             }
+            yield break;
         }
 
 

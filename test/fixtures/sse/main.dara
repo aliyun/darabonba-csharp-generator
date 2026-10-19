@@ -1,0 +1,69 @@
+import "./source" Source;
+
+init();
+
+async function callSSEApi(): asyncIterator[string] {
+  yield 'first';
+  return null;
+  yield 'unreachable';
+}
+
+async function nested(): asyncIterator[string] {
+  var events = callSSEApi();
+  for (var event : events) {
+    yield event;
+  }
+}
+
+async function instance(source: Source): asyncIterator[string] {
+  var events = source.callSSEApi();
+  for (var event : events) {
+    yield event;
+  }
+}
+
+async function imported(): asyncIterator[string] {
+  var events = Source.values();
+  for (var event : events) {
+    yield event;
+  }
+}
+
+async function consume(): string {
+  var events = nested();
+  var result = '';
+  for (var event : events) {
+    result = event;
+  }
+  return result;
+}
+
+async function forward(events: asyncIterator[string]): asyncIterator[string] {
+  for (var event : events) {
+    yield event;
+  }
+}
+
+async function outer(): string {
+  return consume();
+}
+
+async function ordinary(): string {
+  return 'ordinary';
+}
+
+async function importedConsumer(): string {
+  return Source.consumeValues();
+}
+
+async function instanceConsumer(source: Source): string {
+  return source.consumeInstance();
+}
+
+async function importedOuter(): string {
+  return importedConsumer();
+}
+
+async function ordinaryCycle(): string {
+  return Source.cycleA();
+}

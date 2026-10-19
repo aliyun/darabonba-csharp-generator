@@ -1,0 +1,9 @@
+{
+  "scope": "test",
+  "name": "sse",
+  "version": "1.0.0",
+  "main": "./main.dara",
+  "csharp": {
+    "namespace": "SseFixture"
+  }
+}

@@ -5,7 +5,14 @@
     <TargetFramework>netcoreapp2.1</TargetFramework>
     <RootNamespace>Darabonba.Test</RootNamespace>
   </PropertyGroup>
+  <PropertyGroup Label="DarabonbaAsyncEnumerable" Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'netstandard2.0')) And $([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)')) != '.NETFramework'">
+    <DefineConstants>$(DefineConstants);DARA_ASYNC_ENUMERABLES_API</DefineConstants>
+    <LangVersion Condition="'$(LangVersion)' == '' Or '$(LangVersion)' == 'default' Or $([System.Text.RegularExpressions.Regex]::IsMatch('$(LangVersion)', '^[1-7](\.[0-9]+)?$'))">8.0</LangVersion>
+  </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="Darabonba" Version="1.0.0"/>
+  </ItemGroup>
+  <ItemGroup Label="DarabonbaAsyncEnumerable" Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'netstandard2.0')) And $([MSBuild]::GetTargetFrameworkIdentifier('$(TargetFramework)')) != '.NETFramework' And !$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'netstandard2.1'))">
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="8.0.0"/>
   </ItemGroup>
 </Project>

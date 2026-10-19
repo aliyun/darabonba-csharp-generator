@@ -27,6 +27,7 @@ namespace Darabonba.Test.Model
             }
         }
 
+        #if DARA_ASYNC_ENUMERABLES_API
         public static async IAsyncEnumerable<string> TestAsync()
         {
             ConsoleClient.Log("test");
@@ -39,6 +40,7 @@ namespace Darabonba.Test.Model
                 yield return test;
             }
         }
+        #endif
 
     }
 }

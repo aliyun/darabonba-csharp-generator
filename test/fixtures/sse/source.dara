@@ -1,0 +1,34 @@
+@clientName('SourceClient')
+init();
+
+async function callSSEApi(): asyncIterator[string] {
+  yield 'instance';
+}
+
+static async function values(): asyncIterator[string] {
+  yield 'static';
+}
+
+static async function consumeValues(): string {
+  var result = '';
+  for (var event : values()) {
+    result = event;
+  }
+  return result;
+}
+
+async function consumeInstance(): string {
+  var result = '';
+  for (var event : callSSEApi()) {
+    result = event;
+  }
+  return result;
+}
+
+static async function cycleA(): string {
+  return cycleB();
+}
+
+static async function cycleB(): string {
+  return cycleA();
+}
