@@ -1,4 +1,7 @@
 # ChangeLog
+## 1.2.4 - 2026-12-28
+> Include the SDK package version and endpoint source in the User-Agent of generated Tea C# OpenAPI clients while preserving compatibility with older OpenAPI Core versions.
+
 ## 1.2.3 - 2025-10-31
 > Fix: move dependency marked to dependencies.
 

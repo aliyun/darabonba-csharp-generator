@@ -1,0 +1,11 @@
+{
+  "name": "OpenApiUtil",
+  "main": "main.tea",
+  "releases": {
+    "csharp": "AlibabaCloud.OpenApiUtil:1.1.2"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.OpenApiUtil",
+    "className": "Client"
+  }
+}

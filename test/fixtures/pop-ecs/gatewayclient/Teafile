@@ -1,0 +1,11 @@
+{
+  "name": "GatewayClient",
+  "main": "main.tea",
+  "releases": {
+    "csharp": "AlibabaCloud.GatewayPop:0.0.5"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.GatewayPop",
+    "className": "Client"
+  }
+}
