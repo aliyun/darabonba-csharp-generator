@@ -1,4 +1,8 @@
 # ChangeLog
+## 2.0.4 - 2026-12-28
+> Add synchronous and asynchronous SSE API generation through `callSSEApi` and `callSSEApiAsync`.
+> Include the effective NuGet package version and endpoint source in the User-Agent of generated OpenAPI clients while preserving compatibility with existing clients.
+
 ## 2.0.3 - 2025-10-31
 > Fix: move dependency marked to dependencies.
 
