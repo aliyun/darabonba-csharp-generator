@@ -1,0 +1,29 @@
+{
+  "name": "Ecs20140526",
+  "scope": "alibabacloud",
+  "version": "0.0.1",
+  "main": "./main.tea",
+  "libraries": {
+    "OpenApi": "alibabacloud:OpenApiV2:*",
+    "GatewayClient": "alibabacloud:GatewayPOPV2:*"
+  },
+  "releases": {
+    "csharp": "AlibabaCloud.SDK.Ecs20140526:0.0.1"
+  },
+  "csharp": {
+    "className": "Client",
+    "namespace": "AlibabaCloud.SDK.Ecs20140526",
+    "packageInfo": {
+      "name": "ecs",
+      "title": "alibabacloud-ecs",
+      "description": "Alibaba Cloud Elastic Compute Service (20140526) SDK Library for .NET",
+      "company": "Alibaba Cloud",
+      "property": {
+        "PackageTags": "Alibaba Aliyun Elastic Compute Service SDK",
+        "Copyright": "\u00a92009-present Alibaba Cloud",
+        "PackageProjectUrl": "https://github.com/aliyun/alibabacloud-csharp-sdk",
+        "PackageIconUrl": "https://www.alibabacloud.com/favicon.ico"
+      }
+    }
+  }
+}

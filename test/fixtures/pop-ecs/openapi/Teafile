@@ -1,0 +1,18 @@
+{
+  "scope": "alibabacloud",
+  "name": "OpenApiV2",
+  "version": "0.1.32",
+  "main": "./main.tea",
+  "releases": {
+    "csharp": "AlibabaCloud.OpenApiClient:0.2.4"
+  },
+  "exports": {
+    "OpenApiUtil": "./utils.dara"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.OpenApiClient",
+    "exports": {
+      "OpenApiUtil": "Utils"
+    }
+  }
+}

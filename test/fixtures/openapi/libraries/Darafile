@@ -1,0 +1,12 @@
+{
+  "scope": "alibabacloud",
+  "name": "OpenApi",
+  "version": "0.2.4",
+  "main": "./openapi.dara",
+  "releases": {
+    "csharp": "AlibabaCloud.OpenApiClient:0.2.4"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.OpenApiClient"
+  }
+}
