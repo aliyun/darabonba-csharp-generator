@@ -1,0 +1,11 @@
+{
+  "name": "EndpointUtil",
+  "main": "main.tea",
+  "releases": {
+    "csharp": "AlibabaCloud.EndpointUtil:0.1.2"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.EndpointUtil",
+    "className": "Common"
+  }
+}

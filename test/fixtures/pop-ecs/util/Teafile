@@ -1,0 +1,11 @@
+{
+  "name": "Util",
+  "main": "main.tea",
+  "releases": {
+    "csharp": "AlibabaCloud.TeaUtil:0.1.21"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.TeaUtil",
+    "className": "Common"
+  }
+}

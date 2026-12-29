@@ -1,0 +1,20 @@
+{
+  "name": "Ecs20140526",
+  "main": "main.tea",
+  "libraries": {
+    "OpenApi": "./openapi",
+    "GatewayClient": "./gatewayclient",
+    "Util": "./util",
+    "OpenApiUtil": "./openapiutil",
+    "EndpointUtil": "./endpointutil"
+  },
+  "csharp": {
+    "namespace": "AlibabaCloud.SDK.Ecs20140526",
+    "packageInfo": {
+      "name": "ecs"
+    }
+  },
+  "releases": {
+    "csharp": "AlibabaCloud.SDK.Ecs20140526:5.0.2"
+  }
+}
